@@ -4,6 +4,14 @@ $name = "Bob";
 
 echo $name;
 
+$index = $_GET["index"];
+
+Values[0] = 5;
+Values[1] = 10;
+
+Values["Hej"] = 5;
+Values["Hejdå"] = 10;
+
 
 ?>
 
@@ -17,7 +25,7 @@ echo $name;
 <body>
     <p>
         <?php
-        echo "Hej $name";
+        echo "Du har valt index nr $index";
 
         ?>
     </p>
