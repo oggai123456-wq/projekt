@@ -1,13 +1,10 @@
 <?php
 
-$name = "Bob";
+$username = $_POST["username"];
+$password = $_POST["password"];
 
-echo $name;
-
-$index = $_GET["index"];
-$name = $_GET["name"];
-
-
+echo $username;
+echo $password;
 
 ?>
 
@@ -19,12 +16,11 @@ $name = $_GET["name"];
     <title>Document</title>
 </head>
 <body>
-    <p>
-        <?php
-        echo "Hej $name, du har valt index nr $index";
-
-        ?>
-    </p>
+    <form method="POST">
+        <input type="text" name="username">
+        <input type="password" name="password">
+        <button type="submit">Logga in</button>
+</form>
     
 </body>
 </html>
