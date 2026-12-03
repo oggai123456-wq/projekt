@@ -6,11 +6,6 @@ echo $name;
 
 $index = $_GET["index"];
 
-Values[0] = 5;
-Values[1] = 10;
-
-Values["Hej"] = 5;
-Values["Hejdå"] = 10;
 
 
 ?>
