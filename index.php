@@ -2,7 +2,10 @@
 
 phpinfo();
 
-echo "Hej";
+$value = 1;
+
+echo $value
+
 
 ?>
 
