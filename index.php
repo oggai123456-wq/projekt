@@ -1,10 +1,8 @@
 <?php
 
-phpinfo();
+$name = "Bob";
 
-$value = 1;
-
-echo $value
+echo $name;
 
 
 ?>
@@ -17,6 +15,12 @@ echo $value
     <title>Document</title>
 </head>
 <body>
+    <p>
+        <?php
+        echo "Hej $name";
+
+        ?>
+    </p>
     
 </body>
 </html>
