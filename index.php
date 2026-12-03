@@ -20,7 +20,7 @@ $index = $_GET["index"];
 <body>
     <p>
         <?php
-        echo "Du har valt index nr $index";
+        echo "Hej $name, du har valt index nr $index";
 
         ?>
     </p>
