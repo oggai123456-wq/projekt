@@ -5,6 +5,7 @@ $name = "Bob";
 echo $name;
 
 $index = $_GET["index"];
+$name = $_GET["name"];
 
 
 
