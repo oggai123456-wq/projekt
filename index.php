@@ -26,7 +26,7 @@ $meddelande = $_GET["message"];
 
 echo $mängd;
 
-for(i=0; i<$mängd; i++;) {
+for($i=0; $i<$mängd; $i++;) {
     if($mängd>100;){
         $mängd = 50;
     }
