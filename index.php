@@ -3,9 +3,6 @@
 $username = $_POST["username"];
 $password = $_POST["password"];
 
-echo $username;
-echo $password;
-
 ?>
 
 <!DOCTYPE html>
@@ -16,6 +13,9 @@ echo $password;
     <title>Document</title>
 </head>
 <body>
+    <p>Välkommen <?php echo $username ?></p>
+
+
     <form method="POST">
         <input type="text" name="username" placeholder="Username">
         <input type="password" name="password" placeholder="Password">
