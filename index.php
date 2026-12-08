@@ -4,6 +4,7 @@ $username = $_POST["username"];
 $password = $_POST["password"];
 
 $mängd = $_GET["amount"];
+$meddelande = $_GET["message"]
 
 ?>
 
@@ -24,6 +25,13 @@ $mängd = $_GET["amount"];
 <?php
 
 echo $mängd;
+
+for(i=0; i<$mängd; i++) {
+    if($mängd>100){
+        $mängd = 50
+    }
+    echo $meddelande
+}
 
 ?>
 
