@@ -1,9 +1,8 @@
 <?php
 
-$namn = "Bob";
-$ålder = 123;
+$namn = $_GET["name"];
+$ålder $_GET["age"];
 
-echo $namn;
 
 
 ?>
