@@ -1,7 +1,7 @@
 <?php
 
 $namn = $_GET["name"];
-$ålder $_GET["age"];
+$ålder = $_GET["age"];
 
 ?>
 
