@@ -3,8 +3,7 @@
 $username = $_POST["username"];
 $password = $_POST["password"];
 
-$rättUsername = "Bob"
-$rättPassword = "hemligtLösenord123"
+$mängd = $_GET["amount"];
 
 ?>
 
@@ -21,11 +20,13 @@ $rättPassword = "hemligtLösenord123"
         <input type="password" name="password" placeholder="Password">
         <button type="submit">Logga in</button>
 </form>
-    
-    <?php if($username == $rättUsername && $password == $rättPassword): ?>
-        <h1>Välkommen $rättUsername</h1>
 
-        <?php endif; ?>
+<?php
+
+echo $mängd;
+
+?>
+
 
 </body>
 </html>
