@@ -1,16 +1,19 @@
-
 <?php
+$inmatat_lösenord = $_GET["password"];
+$rätt_lösenord = "ABC123";
 
-$username = $_POST["username"]
-$password = $_POST["password"]
+if($inmatat_lösenord == $rätt_lösenord){
+    //  Loggar in användaren
+    echo "Du har loggat in.";
+}else{
+    echo "Fel lösenord."
+}
 
-$mängd = $_GET["amount"]
-$meddelande = $_GET["message"]
 
 ?>
 
 <!DOCTYPE html>
-<html lang="sv">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,25 +21,8 @@ $meddelande = $_GET["message"]
 </head>
 <body>
 
-    <form method="POST">
-        <input type="text" name="username" placeholder="Username">
-        <input type="password" name="password" placeholder="Password">
-        <button type="submit">Logga in</button>
-    </form>
 
-    <?php
 
-    if ($mängd > 100) {
-        $mängd = 50;
-    }
-
-    echo $mängd;
-
-    for ($i = 0; $i < $mängd; $i++) {
-        echo $meddelande;
-    }
-
-    ?>
-
+    
 </body>
 </html>
