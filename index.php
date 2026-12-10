@@ -1,40 +1,20 @@
 <?php
-
 session_start();
+$correctPassword = "ABC123";
 
-$rätt_lösenord = "ABC123"; // Definierar rätt lösenord.
-
-$namn = "";
-
+if($_SERVER["REQUEST_METHOD"] == "POST") {
+    $username = $_POST["username"];
+    $password = $_POST["password"];
+    if($password == $correctPassword){
+        // Logga in.
+        $_SESSION["logged_in"] = true;
+        $_SESSION["username"] = $username;
+    }
+}
 
 if(isset($_SESSION["logged_in"])){
-    // Om vi är inloggade.
-    $namn = $_SESSION["name"];
-    echo "Välkommen $namn";
-}else{
-    // Om vi inte är inloggade
-    $namn = $_GET["name"];
-    $inmatat_lösenord = $_GET["password"]; // Användarens inmatning.
-
-
-    if(isset($_GET["password"])){ // Ser om "password" -nyckeln är definierad.
-        if($inmatat_lösenord == $rätt_lösenord){ // Jämför variablerna
-        //  Loggar in användaren
-            $_SESSION["logged_in"] = true;
-            $_SESSION["name"] = $namn;
-        }else{
-            echo "Fel lösenord."; // Berättar att lösenordet är fel.
+    $username = $_SESSION["username"];
 }
-}else{
-    echo "Vänligen skriv ditt lösenord.";
-}
-
-
-}
-
-
-
-
 
 ?>
 
@@ -46,9 +26,18 @@ if(isset($_SESSION["logged_in"])){
     <title>Document</title>
 </head>
 <body>
+    <?php if(isset($_SESSION["logged_in"])): ?>
+        <h1>
+            Välkommen, <?php echo $username; ?>
+        </h1>
+    <?php endif; ?>
 
-
-
-    
+    <?php if(!isset($_SESSION["logged_in"])): ?>
+        <form action="index.php" method="POST">
+            <input type="text" name="username">
+            <input type="password" name="password">
+            <button type="submit">Logga in</button>
+        </form>
+    <?php endif; ?>
 </body>
 </html>
