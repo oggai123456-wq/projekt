@@ -13,7 +13,6 @@ if(isset($_SESSION["logged_in"])){
     if(isset($_GET["password"])){ // Ser om "password" -nyckeln är definierad.
     if($inmatat_lösenord == $rätt_lösenord){ // Jämför variablerna
     //  Loggar in användaren
-    echo "Du har loggat in."; // Berättar att användaren har loggat in.
     $_SESSION["logged_in"] = true;
     }else{
     echo "Fel lösenord."; // Berättar att lösenordet är fel.
