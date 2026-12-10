@@ -6,7 +6,7 @@ if($inmatat_lösenord == $rätt_lösenord){
     //  Loggar in användaren
     echo "Du har loggat in.";
 }else{
-    echo "Fel lösenord."
+    echo "Fel lösenord.";
 }
 
 
