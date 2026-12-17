@@ -8,7 +8,7 @@ if($_SERVER["REQUEST_METHOD"] === "POST"){
 
     $sql = "SELECT * FROM users";
 
-    $conn->query($sql);
+    $result = $conn->query($sql);
 }
 
 
@@ -22,7 +22,7 @@ if($_SERVER["REQUEST_METHOD"] === "POST"){
     <title>Document</title>
 </head>
 <body>
-    <form action="index.php" method="POST">
+    <form action="Login.php" method="POST">
         <input type="text" name="username" placeholder="username">
         <input type="password" name="password" placeholder="password">
         <button type="submit">LOGIN</button>

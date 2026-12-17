@@ -24,7 +24,7 @@ if($_SERVER["REQUEST_METHOD"] === "POST"){
     <title>Document</title>
 </head>
 <body>
-    <form action="index.php" method="POST">
+    <form action="register.php" method="POST">
         <input type="text" name="username" placeholder="username">
         <input type="password" name="password" placeholder="password">
         <button type="submit">REGISTER</button>
