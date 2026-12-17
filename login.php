@@ -9,6 +9,8 @@ if($_SERVER["REQUEST_METHOD"] === "POST"){
     $sql = "SELECT * FROM users";
 
     $result = $conn->query($sql);
+
+    echo $result->num_rows;
 }
 
 
