@@ -2,8 +2,11 @@
 
 $conn = new mysqli("localhost", "Oskar", "ABC123", "store");
 
+$username = $_POST["username"];
+$password = $_POST["password"];
+
 $sql = "INSERT INTO users (name, password)
-VALUES ('Test1', '12345')";
+VALUES ('$username', '$password')";
 
 $conn->query($sql);
 
