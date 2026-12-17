@@ -1,7 +1,11 @@
 <?php
 
-$conn = new mysqli("localhost", "pow", "ABC123", "pow");
+$conn = new mysqli("localhost", "Oskar", "ABC123", "store");
 
+$sql "INSERT INTO users (name, password)
+VALUES ('Test1', '12345')";
+
+$conn->query($sql);
 
 
 
@@ -15,6 +19,11 @@ $conn = new mysqli("localhost", "pow", "ABC123", "pow");
     <title>Document</title>
 </head>
 <body>
+    <form action="index.php" method="POST">
+        <input type="text" name="username">
+        <input type="password" name="password">
+        <button type="submit">REGISTER</button>
+</form>
     
 </body>
 </html>
