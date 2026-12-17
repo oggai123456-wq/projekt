@@ -1,5 +1,7 @@
 <?php
 
+session_start();
+
 $conn = new mysqli("localhost", "Oskar", "ABC123", "store");
 
 if($_SERVER["REQUEST_METHOD"] === "POST"){
@@ -9,8 +11,10 @@ if($_SERVER["REQUEST_METHOD"] === "POST"){
     $sql = "SELECT * FROM users WHERE name=$username AND password=$password";
 
     $result = $conn->query($sql);
-
-    echo $result->num_rows;
+    if($result->num_rows === 1){
+        $_SESSION["logged_in"] = true;
+        echo "Du har loggat in.";
+    }
 }
 
 
