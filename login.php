@@ -1,0 +1,30 @@
+<?php
+
+$conn = new mysqli("localhost", "Oskar", "ABC123", "store");
+
+$username = $_POST["username"];
+$password = $_POST["password"];
+
+$sql = "INSERT INTO users (name, password)
+VALUES ('$username', '$password')";
+
+$conn->query($sql);
+
+
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="index.php" method="POST">
+        <input type="text" name="username" placeholder="username">
+        <input type="password" name="password" placeholder="password">
+        <button type="submit">LOGIN</button>
+</form>
+</body>
+</html>
