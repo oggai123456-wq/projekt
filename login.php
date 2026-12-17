@@ -6,7 +6,7 @@ if($_SERVER["REQUEST_METHOD"] === "POST"){
     $username = $_POST["username"];
     $password = $_POST["password"];
 
-    $sql = "SELECT * FROM users";
+    $sql = "SELECT * FROM users WHERE name=$username";
 
     $result = $conn->query($sql);
 
