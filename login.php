@@ -6,8 +6,7 @@ if($_SERVER["REQUEST_METHOD"] === "POST"){
     $username = $_POST["username"];
     $password = $_POST["password"];
 
-    $sql = "INSERT INTO users (name, password)
-    VALUES ('$username', '$password')";
+    $sql = "SELECT * FROM users";
 
     $conn->query($sql);
 }
