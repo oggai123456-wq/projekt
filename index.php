@@ -2,7 +2,7 @@
 
 $conn = new mysqli("localhost", "Oskar", "ABC123", "store");
 
-$sql "INSERT INTO users (name, password)
+$sql = "INSERT INTO users (name, password)
 VALUES ('Test1', '12345')";
 
 $conn->query($sql);
