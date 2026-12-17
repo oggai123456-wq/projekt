@@ -2,13 +2,15 @@
 
 $conn = new mysqli("localhost", "Oskar", "ABC123", "store");
 
-$username = $_POST["username"];
-$password = $_POST["password"];
+if($_SERVER["REQUEST_METHOD"] === "POST"){
+    $username = $_POST["username"];
+    $password = $_POST["password"];
 
-$sql = "INSERT INTO users (name, password)
-VALUES ('$username', '$password')";
+    $sql = "INSERT INTO users (name, password)
+    VALUES ('$username', '$password')";
 
-$conn->query($sql);
+    $conn->query($sql);
+}
 
 
 ?>
